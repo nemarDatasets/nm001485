@@ -1,0 +1,2 @@
+montage_id	tier	heuristic	method	n_recordings	hours	state
+m0146e8b48445a619	T7p	yes	positions stated in the dataset's own text (paper_placements.tsv); 0 sources and 0 detectors explicitly numbered there	20	14.0729	evidence-only

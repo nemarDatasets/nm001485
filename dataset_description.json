@@ -1,0 +1,39 @@
+{
+  "Name": "Dataset For: Shedding light on the prefrontal correlates of mental workload in simulated driving: A functional near-infrared spectroscopy study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Geißler, Christoph",
+    "Schneider, Jörn",
+    "Frings, Christian"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.23668/psycharchives.4424",
+    "https://www.psycharchives.org/handle/20.500.12034/4003",
+    "https://doi.org/10.1038/s41598-020-80477-w"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "7de35f009a",
+      "CodeURL": "https://github.com/nemarDatasets/nm000923/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.psycharchives.org/handle/20.500.12034/4003",
+      "DOI": "10.23668/psycharchives.4424",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-020-80477-w).",
+  "EthicsApprovals": [
+    "Furthermore, the local ethical review committee at the University of Trier evaluated and approved the study."
+  ],
+  "Funding": [
+    "Projekt DEAL"
+  ],
+  "Version": "1.0.0"
+}

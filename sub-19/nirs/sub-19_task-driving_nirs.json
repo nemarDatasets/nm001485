@@ -1,0 +1,48 @@
+{
+  "TaskName": "driving",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 36,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 2351.62,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport",
+  "FactsProvenance": {
+    "device": {
+      "Value": "NIRx NIRSport",
+      "Confidence": "paper",
+      "Source": "Geissler, Schneider & Frings 2021, Sci Rep 11:705, doi:10.1038/s41598-020-80477-w (Europe PMC PMC7804012 full text, Methods > fNIRS measurement)",
+      "Quote": "Hemodynamic changes were recorded with an eight source, eight detector, portable, time-multiplexed, two wavelengths NIRSport (NIRx Medical Technologies LLC, USA) fNIRS device."
+    },
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "stated",
+      "Source": "release data: probe.link 'type' column of every nirs.core.Data object in SimulatedDriving.mat (variable raw; inspection Job g3c-pa4424-insp3); the paper states 'two wavelengths' without values",
+      "Quote": "link types ['760.0', '850.0'] in all 22 objects, 36 link rows (18 source-detector pairs x 2 wavelengths)"
+    },
+    "sampling_frequency": {
+      "Value": 7.8125,
+      "Confidence": "stated",
+      "Source": "release data: time vector of every nirs.core.Data object (inspection Job g3c-pa4424-insp3); Geissler, Schneider & Frings 2021, Sci Rep 11:705 (PMC7804012, Methods)",
+      "Quote": "time step 0.128000 s in all 22 objects (1/0.128 = 7.8125 Hz) || \"Signals were recorded with NIRStar (NIRx Medical Technologies LLC, USA) recording software with a frequency of 7.81 Hz.\""
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), unit not stated",
+      "Confidence": "stated",
+      "Source": "release data (probe.link types are wavelengths; values 1.8e-6 to 1.76, all positive) and the authors' pipeline psycharchives.4423 'NIRS Toolbox Processing Pipeline for Neuro Data of SimulatedDriving'",
+      "Quote": "%Convert raw electrical data into optical density  j = nirs.modules.OpticalDensity(j); ... j = nirs.modules.BeerLambertLaw(j); %Create object with blood types  hb = j.run(raw);"
+    },
+    "layout": {
+      "Value": "8 sources, 8 detectors, 18 channels (source-detector pairs) over bilateral middle/superior frontal gyrus; 10-10 positions sources AF3, AF4, AF7, AF8, F3, F4, FC1, FC2, detectors Fp1, Fp2, F1, F2, F5, F6, FC3, FC4",
+      "Confidence": "paper",
+      "Source": "Geissler, Schneider & Frings 2021, Sci Rep 11:705 (PMC7804012, Methods); release data probe.link (18 pairs, sources 1-8, detectors 1-8)",
+      "Quote": "For optimal coverage of the MFG AF3, AF4, AF7, AF8, F3, F4, FC1 and FC2 were computed as source positions and FP1, FP2, F1, F2, F5, F6, FC3 and FC4 were computed as detector positions. This resulted in eighteen different channels"
+    }
+  },
+  "NIRSPlacementScheme": "montage relative to the 10-10 system, with reference to AF3, AF4, AF7, AF8, F3, F4, over middle frontal gyrus, superior frontal gyrus, dorsolateral prefrontal cortex (see README)",
+  "CapManufacturersModelName": "NIRScap"
+}
