@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Geißler, Christoph": {},
+    "Schneider, Jörn": {},
+    "Frings, Christian": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.23668/psycharchives.4424",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-020-80477-w",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001485",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001485",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.23668/psycharchives.4423",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Projekt DEAL"
+    }
+  ],
+  "title": "Dataset For: Shedding light on the prefrontal correlates of mental workload in simulated driving: A functional near-infrared spectroscopy study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "114 MB (21 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 20 adults performing simulated country and city driving, collected to examine the prefrontal correlates of mental workload. Data were recorded with an 8-source, 8-detector NIRx NIRSport system (18 channels, 760 and 850 nm, 7.8125 Hz) and are provided in BIDS-NIRS format as SNIRF files with event markers.",
+  "methods_description": "Continuous-wave fNIRS was recorded over bilateral prefrontal cortex with a NIRx NIRSport (8 sources, 8 detectors, 18 source-detector pairs, 760 and 850 nm wavelengths, 7.8125 Hz) during simulated country and city driving. Original NIRS toolbox objects were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
+      "term": "mental workload"
+    },
+    {
+      "term": "simulated driving"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    }
+  ],
+  "source_hash": "58deb1134726eac8860d29937d7de620db1a36bf798dedaee1a234ae70ff95a8"
+}
