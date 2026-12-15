@@ -1,11 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Dataset For: Shedding light on the prefrontal correlates of mental workload in simulated driving: A functional near-infrared spectroscopy study",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 20 adults performing simulated country and city driving, collected to examine the prefrontal correlates of mental workload. Data were recorded with an 8-source, 8-detector NIRx NIRSport system (18 channels, 760 and 850 nm, 7.8125 Hz) and are provided in BIDS-NIRS format as SNIRF files with task events.",
+  "methods_description": "Continuous-wave fNIRS was recorded over bilateral prefrontal cortex (middle frontal gyrus coverage) with a portable NIRx NIRSport device (8 sources, 8 detectors, 18 source-detector pairs, two wavelengths) during simulated driving on country and city courses. Raw light-intensity data were converted unchanged from NIRS toolbox objects to SNIRF.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Geißler, Christoph": {},
     "Schneider, Jörn": {},
     "Frings, Christian": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mental workload"
+    },
+    {
+      "term": "simulated driving"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.23668/psycharchives.4424",
@@ -38,46 +67,20 @@
       "funder_name": "Projekt DEAL"
     }
   ],
-  "title": "Dataset For: Shedding light on the prefrontal correlates of mental workload in simulated driving: A functional near-infrared spectroscopy study",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "114 MB (21 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 20 adults performing simulated country and city driving, collected to examine the prefrontal correlates of mental workload. Data were recorded with an 8-source, 8-detector NIRx NIRSport system (18 channels, 760 and 850 nm, 7.8125 Hz) and are provided in BIDS-NIRS format as SNIRF files with event markers.",
-  "methods_description": "Continuous-wave fNIRS was recorded over bilateral prefrontal cortex with a NIRx NIRSport (8 sources, 8 detectors, 18 source-detector pairs, 760 and 850 nm wavelengths, 7.8125 Hz) during simulated country and city driving. Original NIRS toolbox objects were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
-      "term": "mental workload"
-    },
-    {
-      "term": "simulated driving"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    }
   ],
   "source_hash": "58deb1134726eac8860d29937d7de620db1a36bf798dedaee1a234ae70ff95a8"
 }
