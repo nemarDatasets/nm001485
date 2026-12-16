@@ -4,8 +4,8 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Gei\u00dfler, Christoph",
-    "Schneider, J\u00f6rn",
+    "Geißler, Christoph",
+    "Schneider, Jörn",
     "Frings, Christian"
   ],
   "ReferencesAndLinks": [
@@ -35,5 +35,6 @@
   "Funding": [
     "Projekt DEAL"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001485"
 }
