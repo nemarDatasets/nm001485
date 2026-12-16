@@ -98,14 +98,11 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
 
 ## Paper and verification
 
 - Paper: Christoph Felix Geissler (first author) (2021). Shedding light on the prefrontal correlates of mental workload in simulated driving: a functional near-infrared spectroscopy study. Scientific Reports. https://doi.org/10.1038/s41598-020-80477-w
 - Association with this dataset: confirmed (data statement: PsychArchives record 'Dataset For: Shedding light on the prefrontal correlates of mental workload in simulated driving' / deposit ReferencesAndL [...]; N: 24 completed, 22 analysed / deposit 20 sub-* folders; task: simulated country and city driving / deposit TaskName driving; device: NIRSport 8 sources x 8 detectors, 7.81 Hz, 18 channels, 10-10 NIRScap / deposit NIRx NIRSport, 7.8125 Hz, 8 src, 8 det, 18 pairs, 760/850; authors: Geissler C.F., Schneider J., Frings C. (Sci Rep 2021) / deposit Authors: Geißler, Christoph; Schneider, Jörn; Frings, Christian).
-- Checked against this deposit at commit a4678d6f276f (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Agrees (6): device.make (NIRx); device.model (NIRSport); device.sampling_rate_hz (7.81); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (18).
 - Filled in from the paper (3): CapManufacturersModelName = NIRScap in *_nirs.json (20 files) (doi:10.1038/s41598-020-80477-w, Methods > fNIRS measurement, paragraph 27); NIRSPlacementScheme = montage relative to the 10-10 system, with reference to AF3, AF4, AF7, AF8, F3, F4, over middle frontal gyrus, superior [...] in *_nirs.json (20 files) (doi:10.1038/s41598-020-80477-w, Methods > fNIRS measurement, paragraph 27; rule: descriptive); EthicsApprovals = Furthermore, the local ethical review committee at the University of Trier evaluated and approved the study. in dataset_description.json (doi:10.1038/s41598-020-80477-w, Methods > Participants, paragraph 17).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (6): placement.regions (middle frontal gyrus, superior frontal gyrus, dorsolateral prefrontal cortex); participants.age_mean (22.23); participants.age_sd (2.72); participants.age_range (19, 31); participants.age_unit (years); participants.population (adults).
