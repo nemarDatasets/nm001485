@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset For: Shedding light on the prefrontal correlates of mental workload in simulated driving: A functional near-infrared spectroscopy study",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 20 adults performing simulated country and city driving, collected to examine the prefrontal correlates of mental workload. Data were recorded with an 8-source, 8-detector NIRx NIRSport system (18 channels, 760 and 850 nm, 7.8125 Hz) and are provided in BIDS-NIRS format as SNIRF files with task events.",
-  "methods_description": "Continuous-wave fNIRS was recorded over bilateral prefrontal cortex (middle frontal gyrus coverage) with a portable NIRx NIRSport device (8 sources, 8 detectors, 18 source-detector pairs, two wavelengths) during simulated driving on country and city courses. Raw light-intensity data were converted unchanged from NIRS toolbox objects to SNIRF.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 20 adults performing simulated country and city driving, collected to investigate the prefrontal correlates of mental workload. Data were recorded with an 8-source, 8-detector NIRx NIRSport system (18 channels, 760 and 850 nm, 7.8125 Hz) and are provided as raw continuous-wave amplitude data in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Hemodynamic changes were recorded over bilateral prefrontal cortex with a portable, time-multiplexed NIRx NIRSport device (8 sources, 8 detectors, 18 source-detector pairs, wavelengths 760 and 850 nm) at 7.81 Hz using NIRStar software, during simulated driving on country and city courses. Original NIRS toolbox objects were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,23 +16,24 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "mental workload"
     },
     {
       "term": "simulated driving"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Automobile Driving",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "BIDS-NIRS"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001334"
     }
   ],
   "related_identifiers": [
@@ -80,7 +81,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "58deb1134726eac8860d29937d7de620db1a36bf798dedaee1a234ae70ff95a8"
+  "source_hash": "e383b4fe92cd013c8d1e5c9f3feedc03c39f0711168e8a16e1f2b1ca7f88fad6"
 }
