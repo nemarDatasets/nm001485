@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset For: Shedding light on the prefrontal correlates of mental workload in simulated driving: A functional near-infrared spectroscopy study",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 20 adults performing simulated country and city driving, collected to examine the prefrontal correlates of mental workload. Data were acquired with an 8-source, 8-detector NIRx NIRSport system (18 channels, 760 and 850 nm, 7.8125 Hz) and converted to BIDS-NIRS in SNIRF format, with events taken from the stimulus groups stored in each recording.",
-  "methods_description": "Continuous-wave fNIRS was recorded over bilateral middle frontal gyrus with a NIRx NIRSport (8 sources, 8 detectors, 18 source-detector channels, wavelengths 760 and 850 nm, sampling at 7.8125 Hz) during simulated driving. Raw light-intensity data from NIRS toolbox objects were written unchanged to SNIRF 1.1.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 20 adults performing simulated country and city driving, collected to examine the prefrontal correlates of mental workload. Data were acquired with an 8-source, 8-detector NIRx NIRSport system covering the middle frontal gyrus (18 channels, 760 and 850 nm, 7.8125 Hz). This is a BIDS-NIRS (SNIRF) conversion of the public PsychArchives release.",
+  "methods_description": "Hemodynamic changes were recorded with a portable, time-multiplexed NIRx NIRSport (8 sources, 8 detectors, 18 source-detector channels, wavelengths 760 and 850 nm) at 7.8125 Hz over bilateral prefrontal cortex during simulated country and city driving. Raw continuous-wave amplitude data were converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c568939d991279b525f6c9d4fc4ec889ea377ead9f339ece5b01474b8229f114"
+  "source_hash": "1238f146fe842281f2b1abdb4740b1a654270d008a0727eda2790fc5892a2150"
 }
